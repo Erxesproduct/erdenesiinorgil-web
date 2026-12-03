@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowUpRight, Check, Copy, CreditCard, Phone, ReceiptText, ShoppingBag } from 'lucide-react';
 import catalog from '../data/catalog.json';
 import { money, subtotal } from '../lib/shop.mjs';
+import { DeliveryInfo } from './DeliveryInfo';
 
 export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity: number }[]; onBack: () => void }) {
   const [copyState, setCopyState] = useState('');
@@ -18,6 +19,7 @@ export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity:
     <p className="review-intro">Бүтээгдэхүүнээ нягтлаад дэлгүүртэй холбогдож үнэ, савлагаа болон бэлэн байгаа эсэхийг баталгаажуулаарай.</p>
     <div className="review-lines">{lines.map(line => <div key={line.id}><span>{line.product.name}<small>Сонгосон тоо: {line.quantity} · Нэгжийг лавлах</small></span><strong>{money(line.product.price * line.quantity)}</strong></div>)}</div>
     <div className="review-total"><span>Барааны урьдчилсан дүн</span><strong>{money(total)}</strong></div>
+    <DeliveryInfo compact />
     <div className="service-card"><CreditCard size={22} /><div><h4>QPay төлбөр</h4><p>Онлайн төлбөр одоогоор холбогдоогүй байна. Төлбөрийн нөхцөлийг дэлгүүртэй шууд тохирно уу.</p></div><span className="service-status">Идэвхгүй</span></div>
     <button className="button payment-disabled" disabled>QPay-ээр төлөх</button>
     <div className="service-card"><ReceiptText size={22} /><div><h4>eBarimt баримт</h4><p>Цахим баримтын үйлчилгээ холбогдоогүй байна. Баримтын нөхцөл болон байгууллагын баримтын хүсэлтээ дэлгүүрт мэдэгдэнэ үү.</p></div><span className="service-status">Идэвхгүй</span></div>

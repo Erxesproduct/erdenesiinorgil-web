@@ -4,6 +4,7 @@ import catalog from './data/catalog.json';
 import { cartKey, favoritesKey, limitFor, money, normalizeCart, parseCart, parseFavorites, subtotal } from './lib/shop.mjs';
 import { Modal } from './components/Modal';
 import { CheckoutReview } from './components/CheckoutReview';
+import { DeliveryInfo } from './components/DeliveryInfo';
 
 type Product = typeof catalog.products[number];
 type CartLine = { id: number; quantity: number };
@@ -106,6 +107,7 @@ export function App() {
         {filtered.length > visibleCount && <div className="load-more"><button className="button outline" onClick={() => setVisibleCount(count => count + 12)}>Илүү олон бүтээгдэхүүн <Plus size={17} /></button><small>{Math.min(visibleCount, filtered.length)} / {filtered.length} бүтээгдэхүүн</small></div>}
       </section>
       <section className="story section-wrap" id="story"><div className="story-photo"><img src="/images/877082.webp" alt="Ногоон амтат чинжүүний сонголт" loading="lazy" /><span>БАЯННУУР → ӨМНӨГОВЬ</span></div><div className="story-copy"><span className="eyebrow">БИДНИЙ ТУХАЙ</span><h2>Ширээ дүүрэн өнгө.<br /><em>Өдөр дүүрэн амт.</em></h2><p>Бид Баяннуурын шинэ ногоо, жимсийг Өмнөговь аймагт тогтмол нийлүүлдэг. Өдөр тутмын хоолноос эхлээд гэр бүлийн амтат мөч бүрт тохирох сонголтоо манайхаас олоорой.</p><a href={`tel:+976${catalog.contact.phone}`} className="text-link">Бидэнтэй холбогдох <ArrowUpRight size={18} /></a><div className="story-location"><MapPin size={19} />{catalog.contact.address}</div></div></section>
+      <DeliveryInfo />
       <section className="contact-band section-wrap" id="contact"><div><span className="eyebrow">БИД ТАНД ТУСАЛЪЯ</span><h2>Сонголт хийхэд тусламж хэрэгтэй юу?</h2><p>Үнэ, савлагаа, бэлэн байгаа эсэх болон хүргэлтээ лавлаарай.</p></div><a className="button primary" href={`tel:+976${catalog.contact.phone}`}><Phone size={18} /> {catalog.contact.phone} <ArrowUpRight size={18} /></a></section>
     </main>
     <footer><div className="footer-main section-wrap"><div><a className="brand" href="/"><span className="brand-symbol"><Leaf size={27} /></span><span>Эрдэнэсиин Оргил<small>БАЯННУУРААС ТАНЫ ШИРЭЭНД</small></span></a><p>Байгалийн өнгө, амтыг<br />таны өдөр тутамд.</p></div><div><h3>Дэлгүүр</h3><a href="#catalog" onClick={reset}>Бүх бүтээгдэхүүн</a><a href="#story">Бидний тухай</a><a href="https://erdenesiinorgil.com" target="_blank" rel="noreferrer">Одоогийн дэлгүүр <ArrowUpRight size={12} /></a></div><div><h3>Холбоо барих</h3><a href={`tel:+976${catalog.contact.phone}`}>{catalog.contact.phone}</a><a href={`mailto:${catalog.contact.email}`}>{catalog.contact.email}</a><a href={catalog.contact.facebook} target="_blank" rel="noreferrer">Facebook <ArrowUpRight size={12} /></a></div><div><h3>Бидний хаяг</h3><p>{catalog.contact.address}</p><small>Хүргэлтийн нөхцөлийг утсаар лавлаарай.</small></div></div><div className="footer-bottom section-wrap"><span>© {new Date().getFullYear()} Эрдэнэсиин Оргил</span><span>FRESH FRUITS & VEGETABLES DIRECTLY FROM BAYANNUUR</span><a href="#catalog">Дээш очих ↑</a></div></footer>
