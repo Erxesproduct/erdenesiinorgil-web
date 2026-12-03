@@ -1,4 +1,4 @@
-﻿# Эрдэнэсиин Оргил — Bayannuur produce storefront
+# Эрдэнэсийн Оргил — Bayannuur produce storefront
 
 Mongolian storefront for **FRESH FRUITS & VEGETABLES DIRECTLY FROM BAYANNUUR**, owner Gan-Ochir. Upgrades the public catalog browsing experience at https://erdenesiinorgil.com. The existing merchant checkout remains at the source site until order, payment, receipt and delivery services are connected.
 
@@ -57,3 +57,31 @@ GitHub API confirmed the new repository's default branch was `main` before creat
 - Gan-Ochir must confirm boundaries, exclusions, fees, minimums/free thresholds, weight or chilled handling, delivery windows and pickup availability. Configure the approved delivery service products and supported POS/zone controls in admin; test inside, outside and boundary addresses and both sides of any threshold.
 - Agree and configure order stages through admin. Suggested stages for review: new → awaiting payment → paid → preparing → out for delivery → delivered; cancellation/refund branches must follow the actual service contract. These are proposals, not configured tenant statuses.
 - Only a server-confirmed payment may move an order to paid/fulfillment. Test repeated events, failed payment, cancellations and refunds without duplicate orders or stock changes. The current website has no order creation or tracking and shows no invented order timeline.
+
+### [1.5] Cart-to-receipt acceptance
+
+- **Customer path:** product → cart → review → merchant-supported payment → accepted fiscal receipt. Current local verification ends at cart review because the merchant services are not connected.
+- **Admin paths for the eventual live test:** Payment → Invoices (`/payment/invoices`); Sales → POS (`/sales/pos`); Mongolian → Put response (`/mongolian/put-response`).
+- Complete the approved catalog import, merchant payment/receipt setup and delivery policy first. Connect the actual authenticated server-side order/inventory APIs using the existing variable names supplied by the tenant administrator.
+- Agree a test SKU, quantity, unit, stock, tax, zone/fee and expected total. Use supported merchant test services when available. Record order, invoice and accepted fiscal receipt references without credentials or customer information; reconcile totals, stock and order stage.
+- Verify unpaid/expired/failed payments never fulfill an order, repeated callbacks/retries never duplicate orders or receipts, rejected receipts are recoverable, and cancellation/refund/cleanup preserves the audit trail.
+- **Verified locally:** lint, typecheck and production build pass; six catalog/cart data tests pass; 23 desktop/mobile browser tests pass, with one desktop exclusion for the mobile-only menu case. Checks cover all 55 photos/products, overflow, pagination, search/reset, category parents, unresolved categories, numeric sorting, favorites, shareable product links/reload, dialog Escape/focus, quantity/stock limits, cart persistence/removal/subtotals, corrupt storage, clipboard, mobile navigation, and cart-to-review with disabled QPay/no receipt/no payment or order mutations.
+- **Blocked:** a successful paid order and accepted fiscal receipt cannot be claimed without erxes instance access, merchant services and the approved delivery/tax policy. No test order was submitted to the old live store.
+
+## Vercel Git connection
+
+Project creation succeeded, but Vercel refused Git repository linking with: “You need to add a Login Connection to your GitHub account first.” This preview is deployed directly from the clean committed source, with the commit SHA recorded in deployment metadata.
+
+**Manual path:** Vercel → Account Settings → Authentication → Login Connections → GitHub; then Project → Settings → Git → Connect Git Repository → `Erxesproduct/erdenesiinorgil-web`. Check actual account labels. This is required for automatic future deployments on push.
+
+## Task status
+
+| Task | Status | Outcome / remaining work |
+| --- | --- | --- |
+| 1.1 | manual | Website snapshot imported: 55 products, four category nodes and all product photos. erxes import needs tenant access, units/prices approval and 20 category mappings. |
+| 1.2 | manual | Checkout review works; merchant QPay registration/admin configuration and server integration are not performed. |
+| 1.3 | manual | Receipt availability is explicit; merchant tax/PosAPI setup and accepted receipt integration are not performed. |
+| 1.4 | manual | Published delivery coverage is shown; approved zone fees, tenant controls and order stages are not configured. |
+| 1.5 | blocked | Frontend cart-to-review checks pass; live cart-to-payment-to-fiscal-receipt acceptance awaits tasks 1.1–1.4 and erxes credentials. |
+
+Run `npm test` for catalog/cart data checks and `npm run test:e2e` for browser checks. The browser suite uses installed Google Chrome via Playwright's `chrome` channel (`npx playwright install chrome` on a machine without Chrome).

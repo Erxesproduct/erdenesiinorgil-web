@@ -9,7 +9,7 @@ export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity:
   const lines = cart.flatMap(line => { const p = catalog.products.find(p => p.id === line.id); return p ? [{ ...line, product: p }] : []; });
   const total = subtotal(cart, catalog.products);
   async function copySelection() {
-    const text = ['Эрдэнэсиин Оргил — сонголтын жагсаалт', ...lines.map(line => `${line.product.name} × ${line.quantity} — ${money(line.product.price * line.quantity)} (нэгж, савлагааг лавлах)`), `Барааны урьдчилсан дүн: ${money(total)}`, 'Үнэ, нэгж, үлдэгдэл, хүргэлтээ дэлгүүртэй баталгаажуулна. Энэ нь баталгаажсан захиалга биш.'].join('\n');
+    const text = ['Эрдэнэсийн Оргил — сонголтын жагсаалт', ...lines.map(line => `${line.product.name} × ${line.quantity} — ${money(line.product.price * line.quantity)} (нэгж, савлагааг лавлах)`), `Барааны урьдчилсан дүн: ${money(total)}`, 'Үнэ, нэгж, үлдэгдэл, хүргэлтээ дэлгүүртэй баталгаажуулна. Энэ нь баталгаажсан захиалга биш.'].join('\n');
     try { await navigator.clipboard.writeText(text); setCopyState('Сонголтын жагсаалт хуулагдлаа.'); }
     catch { setCopyState('Хуулж чадсангүй. Дэлгүүртэй утсаар холбогдоно уу.'); }
   }
