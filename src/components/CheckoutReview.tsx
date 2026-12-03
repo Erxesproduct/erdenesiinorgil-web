@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, CreditCard, Phone, ShoppingBag } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, CreditCard, Phone, ReceiptText, ShoppingBag } from 'lucide-react';
 import catalog from '../data/catalog.json';
 import { money, subtotal } from '../lib/shop.mjs';
 
@@ -20,7 +20,8 @@ export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity:
     <div className="review-total"><span>Барааны урьдчилсан дүн</span><strong>{money(total)}</strong></div>
     <div className="service-card"><CreditCard size={22} /><div><h4>QPay төлбөр</h4><p>Онлайн төлбөр одоогоор холбогдоогүй байна. Төлбөрийн нөхцөлийг дэлгүүртэй шууд тохирно уу.</p></div><span className="service-status">Идэвхгүй</span></div>
     <button className="button payment-disabled" disabled>QPay-ээр төлөх</button>
-    <p className="review-disclaimer">Захиалга үүсээгүй. Төлбөр хийгдээгүй.</p>
+    <div className="service-card"><ReceiptText size={22} /><div><h4>eBarimt баримт</h4><p>Цахим баримтын үйлчилгээ холбогдоогүй байна. Баримтын нөхцөл болон байгууллагын баримтын хүсэлтээ дэлгүүрт мэдэгдэнэ үү.</p></div><span className="service-status">Идэвхгүй</span></div>
+    <p className="review-disclaimer">Захиалга үүсээгүй. Төлбөр хийгдээгүй. eBarimt баримт олгогдоогүй.</p>
     <div className="review-actions"><a className="button primary" href={`tel:+976${catalog.contact.phone}`}><Phone size={17} />{catalog.contact.phone} <ArrowUpRight size={17} /></a><button className="button outline" onClick={copySelection}>{copyState.startsWith('Сонголтын') ? <Check size={17} /> : <Copy size={17} />}Сонголтоо хуулах</button></div>
     {copyState && <p className="copy-feedback" role="status">{copyState}</p>}
     <a className="text-link" href="https://erdenesiinorgil.com" target="_blank" rel="noreferrer">Одоогийн дэлгүүр рүү очих <ArrowUpRight size={14} /></a>

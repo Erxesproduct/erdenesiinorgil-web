@@ -41,3 +41,11 @@ GitHub API confirmed the new repository's default branch was `main` before creat
 - Once the actual erxes endpoint, credential variable names and API contract exist, connect a server that calculates authoritative totals and creates invoices idempotently. Verify the paid state with the provider server-side; reject mismatched totals, expired invoices and repeated fulfillment.
 - Test unpaid, paid, expired, failed and duplicated callback cases. Keep only non-secret test references.
 - Current checkout offers cart review, a copyable selection and merchant contact. QPay is disabled. No payment, bank details, QR or order confirmation is fabricated. Activating a visual switch alone is insufficient to enable payment.
+
+### [1.3] eBarimt merchant setup
+
+- **Admin path:** Mongolian → eBarimt (`/mongolian/settings/ebarimt`); Mongolian → Put response (`/mongolian/put-response`). Confirm labels and permissions against the actual tenant.
+- Register and configure the merchant tax identity, branch, district, VAT classifications and supported PosAPI/receipt service endpoint. PosAPI installation, registration, printer setup and operator training are manual operational work.
+- Configure protected receipt service credentials through the merchant's admin. Issue a fiscal receipt only for the correct order state with authoritative tax totals and an accepted provider response. Deduplicate receipt requests by order/payment ID and test retries, rejected receipts, cancellations and refunds.
+- Validate individual and business receipts against the real contract before collecting buyer TIN/name. The disconnected preview collects no tax identity and produces no fiscal QR, receipt number or invented tax calculations.
+- Current review explicitly reports that eBarimt is disconnected and no receipt is issued. This task remains manual and unperformed in erxes.
