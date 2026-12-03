@@ -1,8 +1,17 @@
-/** @typedef {{id:number, price:number, stock:number|null, hasInventory:boolean|null, variantCount:number, optionCount:number, status:string, hidePrice:boolean}} Product */
+/** @typedef {{id:number, price:number, salePrice?:string|null, saleVerified?:boolean, saleStartAt?:string|null, saleExpireAt?:string|null, stock:number|null, hasInventory:boolean|null, variantCount:number, optionCount:number, status:string, hidePrice:boolean}} Product */
 /** @typedef {{id:number, quantity:number}} CartLine */
 export const money = (/** @type {number} */ value) => new Intl.NumberFormat('mn-MN', { maximumFractionDigits: 0 }).format(value) + ' ₮';
 export const cartKey = 'erdenesiinorgil:cart:v1';
-export const favoritesKey = 'erdenesiinorgil:favorites:v1';
+
+/** Only discounts verified against the merchant's sale page can change totals. */
+/** @param {Product} product @param {number} [now] */
+export function priceFor(product, now = Date.now()) {
+  const sale = Number(product.salePrice);
+  if (!product.saleVerified || product.salePrice == null || !Number.isFinite(sale) || sale <= 0 || sale >= product.price) return product.price;
+  if (product.saleStartAt && !(Date.parse(product.saleStartAt) <= now)) return product.price;
+  if (product.saleExpireAt && !(Date.parse(product.saleExpireAt) > now)) return product.price;
+  return sale;
+}
 
 /** @param {Product} product */
 export function limitFor(product) {
@@ -30,12 +39,8 @@ export function parseCart(raw, products) {
 }
 /** @param {CartLine[]} lines @param {Product[]} products */
 export function subtotal(lines, products) {
-  return normalizeCart(lines, products).reduce((sum, line) => sum + (products.find(p => p.id === line.id)?.price || 0) * line.quantity, 0);
-}
-/** @param {string|null} raw @param {Product[]} products @returns {number[]} */
-export function parseFavorites(raw, products) {
-  try {
-    const value = JSON.parse(raw || '[]');
-    return Array.isArray(value) ? [...new Set(value.filter(id => Number.isSafeInteger(id) && products.some(p => p.id === id)))] : [];
-  } catch { return []; }
+  return normalizeCart(lines, products).reduce((sum, line) => {
+    const product = products.find(p => p.id === line.id);
+    return sum + (product ? priceFor(product) : 0) * line.quantity;
+  }, 0);
 }

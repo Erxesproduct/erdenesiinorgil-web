@@ -1,8 +1,14 @@
-# Эрдэнэсийн Оргил — Bayannuur produce storefront
+# Bayannuur produce storefront
 
 Mongolian storefront for **FRESH FRUITS & VEGETABLES DIRECTLY FROM BAYANNUUR**, owner Gan-Ochir. Upgrades the public catalog browsing experience at https://erdenesiinorgil.com. The existing merchant checkout remains at the source site until order, payment, receipt and delivery services are connected.
 
-React + TypeScript + Vite. Responsive catalog, shareable product/filter links, search, category hierarchy, sorting, saved products, accessible product dialogs, and persistent cart. The 55 local optimized product photos originate from this merchant's public catalog.
+React + TypeScript + Vite. Separate Home (`/`), catalog (`/products`) and product (`/products/:id`) pages, header Home/Vegetables/Fruit shortcuts, search, sorting, verified discounts and a persistent cart. The 55 local optimized product photos originate from this merchant's public catalog. Previous query-based links continue to reach the new pages.
+
+## Branding and Home content
+
+The official logo is the image published in the source shop's `logo` field: `https://cdn.zochil.shop/308976e4-cc2a-4251-aee5-191a58e55ddc.png`. It contains **ERDENESIIN ORGIL**. The header uses a compact composition of that image's original mark and lettering; the footer preserves the full original image. The handwritten Mongolian replacement and decorative leaf icon have been removed.
+
+Home uses short Mongolian copy, a sage background, category shortcuts, four discounted products and the merchant's own enabled Home banner (source banner ID `46775`). The separate Zochil platform advertising campaign is excluded. Its source title and image URL are retained in `catalog.broadcasts`. The repeated benefits/phone strip, story and delivery promotional blocks, favorites icons and product icons have been removed. Contact information stays in the footer and cart review.
 
 ```sh
 npm ci
@@ -17,9 +23,11 @@ npm run import:catalog
 
 `src/data/catalog.json` records capture time, upstream shop ID, source page SHA-256 hashes, 55 products and four public category nodes. The read-only importer validates account, currency, pagination, unique IDs and numeric prices. It whitelists public fields and never persists raw upstream shop payloads, payment configuration or tokens. The `data/*-review.csv` files are review worksheets, **not an executed erxes import or a verified erxes template**.
 
-Twenty products have an unresolved category: 19 reference old category IDs `324617` or `324831`, and one has no primary category. Their original IDs are preserved and the storefront groups them under **Бусад бүтээгдэхүүн**. No categories are inferred from product names. No product variants were present at capture time. Unit/pack sizes are not defined by the source and must be confirmed. Published stock is a snapshot, not an inventory reservation. Original sale fields are retained for review; the storefront uses the published base price until sale activation rules are confirmed.
+Twenty products have an unresolved import category: 19 reference old category IDs `324617` or `324831`, and one has no primary category. Their original IDs remain in the catalog and import worksheets. For the requested storefront shortcuts, `src/lib/catalog.ts` groups current and legacy vegetable category IDs plus the unassigned parsley record into **Ногоо** (35), current/legacy fruit IDs into **Жимс** (17), and the remaining three machines into **Тоног төхөөрөмж**. This changes presentation only; it does not repair or write erxes categories. No product variants were present at capture time. Unit/pack sizes are not defined by the source and must be confirmed. Published stock is a snapshot, not an inventory reservation.
 
-Prices use the source's MNT currency. The cart calculates a preliminary merchandise subtotal and labels unit, availability and delivery confirmation requirements. Cart and favorites contain only product IDs and quantities, stay in the customer's browser, and do not create an order. To update the checked-in photos, download the source `images[0]` URLs and optimize them to `public/images/<id>.webp` (1000px max, quality 84); new/missing images fall back to the public source.
+The importer also reconciles the merchant's public `/saled-products` page: 22 products are currently listed at 1,800 MNT against a 2,000 MNT base price. A sale is eligible only when its ID and both prices match that page; non-finite, zero, negative, higher-than-base, not-yet-active, expired and invalid-date discounts are rejected. Product cards, detail pages, sorting, cart totals and copied selections all use the same `priceFor` function. Original sale fields are retained for review.
+
+Prices use the source's MNT currency. The cart calculates a preliminary merchandise subtotal and labels unit, availability and delivery confirmation requirements. Cart IDs and quantities stay in the customer's browser and do not create an order. To update the checked-in photos, download the source `images[0]` URLs and optimize them to `public/images/<id>.webp` (1000px max, quality 84); new/missing images fall back to the public source.
 
 ## Repository workflow
 
@@ -65,7 +73,7 @@ GitHub API confirmed the new repository's default branch was `main` before creat
 - Complete the approved catalog import, merchant payment/receipt setup and delivery policy first. Connect the actual authenticated server-side order/inventory APIs using the existing variable names supplied by the tenant administrator.
 - Agree a test SKU, quantity, unit, stock, tax, zone/fee and expected total. Use supported merchant test services when available. Record order, invoice and accepted fiscal receipt references without credentials or customer information; reconcile totals, stock and order stage.
 - Verify unpaid/expired/failed payments never fulfill an order, repeated callbacks/retries never duplicate orders or receipts, rejected receipts are recoverable, and cancellation/refund/cleanup preserves the audit trail.
-- **Verified locally:** lint, typecheck and production build pass; six catalog/cart data tests pass; 23 desktop/mobile browser tests pass, with one desktop exclusion for the mobile-only menu case. Checks cover all 55 photos/products, overflow, pagination, search/reset, category parents, unresolved categories, numeric sorting, favorites, shareable product links/reload, dialog Escape/focus, quantity/stock limits, cart persistence/removal/subtotals, corrupt storage, clipboard, mobile navigation, and cart-to-review with disabled QPay/no receipt/no payment or order mutations.
+- **Verified locally:** lint, typecheck and production build pass; seven catalog/cart data tests and 26 desktop/mobile browser tests pass. Checks cover official branding, real sales/banner content, compact header, separate Home/catalog/product routes, category shortcuts, direct links/refresh/browser Back, all 55 photos/products, overflow, search/reset, numeric sale-price sorting, expired/invalid discount rejection, cart focus/quantity/stock/persistence, discounted totals/clipboard, corrupt storage, mobile navigation and cart review with disabled QPay/no receipt/no payment or order mutations.
 - **Blocked:** a successful paid order and accepted fiscal receipt cannot be claimed without erxes instance access, merchant services and the approved delivery/tax policy. No test order was submitted to the old live store.
 
 ## Vercel Git connection

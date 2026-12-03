@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
-import { normalizeCart, parseCart, parseFavorites, subtotal, limitFor } from '../src/lib/shop.mjs';
+import { normalizeCart, parseCart, subtotal, limitFor, priceFor } from '../src/lib/shop.mjs';
 
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const { products, categories } = catalog;
@@ -46,8 +46,23 @@ test('unavailable, hidden-price and variant products cannot enter the cart', () 
   const base = products[0];
   for (const change of [{ stock: 0 }, { stock: null }, { hidePrice: true }, { status: 'disabled' }, { variantCount: 1 }, { optionCount: 1 }]) assert.equal(limitFor({ ...base, ...change }), 0);
 });
-test('favorites recover from corrupt storage and keep only known unique IDs', () => {
-  const id = products[0].id;
-  assert.deepEqual(parseFavorites('broken', products), []);
-  assert.deepEqual(parseFavorites(JSON.stringify([id, id, -1, null, String(id)]), products), [id]);
+test('verified sale prices drive cart totals and reject inactive or invalid discounts', () => {
+  const p = products.find(p => p.saleVerified);
+  assert.ok(p);
+  assert.equal(priceFor(p), 1800);
+  assert.equal(subtotal([{ id: p.id, quantity: 2 }], products), 3600);
+  assert.equal(priceFor({ ...p, saleVerified: false }), p.price);
+  for (const value of ['not-a-price', '-1', '0', String(p.price), String(p.price + 1)]) assert.equal(priceFor({ ...p, salePrice: value }), p.price);
+  const now = Date.parse('2026-12-03T00:00:00Z');
+  assert.equal(priceFor({ ...p, saleStartAt: '2026-12-04T00:00:00Z' }, now), p.price);
+  assert.equal(priceFor({ ...p, saleExpireAt: '2026-12-03T00:00:00Z' }, now), p.price);
+  assert.equal(priceFor({ ...p, saleExpireAt: 'invalid' }, now), p.price);
+});
+test('merchant sale-page membership and home banner have source provenance', () => {
+  assert.equal(products.filter(p => p.saleVerified).length, 22);
+  assert.ok(catalog.sourcePages.some(p => p.url.endsWith('/saled-products')));
+  assert.ok(catalog.broadcasts.length > 0);
+  assert.equal(new URL(catalog.contact.logo).hostname, 'cdn.zochil.shop');
+  assert.ok(existsSync(new URL('../public/images/merchant-lockup.webp', import.meta.url)));
+  assert.ok(existsSync(new URL('../public/images/merchant-broadcast.webp', import.meta.url)));
 });

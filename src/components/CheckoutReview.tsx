@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, Check, Copy, CreditCard, Phone, ReceiptText, ShoppingBag } from 'lucide-react';
 import catalog from '../data/catalog.json';
-import { money, subtotal } from '../lib/shop.mjs';
+import { money, priceFor, subtotal } from '../lib/shop.mjs';
 import { DeliveryInfo } from './DeliveryInfo';
 
 export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity: number }[]; onBack: () => void }) {
@@ -9,15 +9,15 @@ export function CheckoutReview({ cart, onBack }: { cart: { id: number; quantity:
   const lines = cart.flatMap(line => { const p = catalog.products.find(p => p.id === line.id); return p ? [{ ...line, product: p }] : []; });
   const total = subtotal(cart, catalog.products);
   async function copySelection() {
-    const text = ['Эрдэнэсийн Оргил — сонголтын жагсаалт', ...lines.map(line => `${line.product.name} × ${line.quantity} — ${money(line.product.price * line.quantity)} (нэгж, савлагааг лавлах)`), `Барааны урьдчилсан дүн: ${money(total)}`, 'Үнэ, нэгж, үлдэгдэл, хүргэлтээ дэлгүүртэй баталгаажуулна. Энэ нь баталгаажсан захиалга биш.'].join('\n');
+    const text = ['FRESH FRUITS & VEGETABLES — сонголтын жагсаалт', ...lines.map(line => `${line.product.name} × ${line.quantity} — ${money(priceFor(line.product) * line.quantity)} (нэгж, савлагааг лавлах)`), `Барааны урьдчилсан дүн: ${money(total)}`, 'Үнэ, нэгж, үлдэгдэл, хүргэлтээ дэлгүүртэй баталгаажуулна. Энэ нь баталгаажсан захиалга биш.'].join('\n');
     try { await navigator.clipboard.writeText(text); setCopyState('Сонголтын жагсаалт хуулагдлаа.'); }
     catch { setCopyState('Хуулж чадсангүй. Дэлгүүртэй утсаар холбогдоно уу.'); }
   }
   return <div className="checkout-review">
     <span className="eyebrow"><ShoppingBag size={15} /> СОНГОЛТОО НЯГТЛАХ</span>
-    <h3>Таны өнгөлөг сагс.</h3>
+    <h3>Таны сонгосон бүтээгдэхүүн</h3>
     <p className="review-intro">Бүтээгдэхүүнээ нягтлаад дэлгүүртэй холбогдож үнэ, савлагаа болон бэлэн байгаа эсэхийг баталгаажуулаарай.</p>
-    <div className="review-lines">{lines.map(line => <div key={line.id}><span>{line.product.name}<small>Сонгосон тоо: {line.quantity} · Нэгжийг лавлах</small></span><strong>{money(line.product.price * line.quantity)}</strong></div>)}</div>
+    <div className="review-lines">{lines.map(line => <div key={line.id}><span>{line.product.name}<small>Сонгосон тоо: {line.quantity} · Нэгжийг лавлах</small></span><strong>{money(priceFor(line.product) * line.quantity)}</strong></div>)}</div>
     <div className="review-total"><span>Барааны урьдчилсан дүн</span><strong>{money(total)}</strong></div>
     <DeliveryInfo compact />
     <div className="service-card"><CreditCard size={22} /><div><h4>QPay төлбөр</h4><p>Онлайн төлбөр одоогоор холбогдоогүй байна. Төлбөрийн нөхцөлийг дэлгүүртэй шууд тохирно уу.</p></div><span className="service-status">Идэвхгүй</span></div>
