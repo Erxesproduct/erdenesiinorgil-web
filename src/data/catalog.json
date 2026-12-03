@@ -1,0 +1,1842 @@
+{
+  "capturedAt": "2026-12-03T08:08:23.378Z",
+  "source": "https://erdenesiinorgil.com",
+  "sourceShopId": 37341,
+  "currency": "MNT",
+  "account": "FRESH FRUITS & VEGETABLES DIRECTLY FROM BAYANNUUR",
+  "expectedProductCount": 55,
+  "sourcePages": [
+    {
+      "url": "https://erdenesiinorgil.com/products?page=1",
+      "sha256": "ad8975950e062aeafbdaef86a5378c3b6076bbfb58388478ddec7e0bc3da8940"
+    },
+    {
+      "url": "https://erdenesiinorgil.com/",
+      "sha256": "0fbdf9a28adc7ce467161e4d9d2a92e8719bc19958714e97238f56bf250b7190"
+    },
+    {
+      "url": "https://erdenesiinorgil.com/saled-products",
+      "sha256": "5c2b7c6dfc0814e872103e1588ec4c8d3fb6bc1f9e80a1b1473f68ceb501568f"
+    },
+    {
+      "url": "https://erdenesiinorgil.com/products?page=2",
+      "sha256": "59bbb7c516b9f8e054726cd771ec87424e9cc3c222fbe0e887c9528fa1cbf098"
+    },
+    {
+      "url": "https://erdenesiinorgil.com/products?page=3",
+      "sha256": "ed5c222417784a949d23ec6d3b22fb2de99fa9de2a7c2cd6ca3c4b7ff0175b5d"
+    }
+  ],
+  "contact": {
+    "phone": "99036977",
+    "email": "Erdenesiinorgil@gmail.com",
+    "address": "Өмнөговь аймаг, Ханбогд сум",
+    "facebook": "https://www.facebook.com/profile.php?id=61559691622521",
+    "logo": "https://cdn.zochil.shop/308976e4-cc2a-4251-aee5-191a58e55ddc.png"
+  },
+  "categories": [
+    {
+      "id": 326756,
+      "name": "Өөртөө үйлчлэх автомат машин",
+      "parentId": null,
+      "status": "enabled",
+      "image": "https://cdn.zochil.shop/1c4e302c-aa3a-4dba-ae76-806c499953a8_t500.png"
+    },
+    {
+      "id": 324599,
+      "name": "Ногоо, жимс",
+      "parentId": null,
+      "status": "enabled",
+      "image": "https://cdn.zochil.shop/7c6f098c-2096-4d16-b366-b450fba28fb3_t500.png"
+    },
+    {
+      "id": 330402,
+      "name": "Нарийн ногоо",
+      "parentId": 324599,
+      "status": "enabled",
+      "image": null
+    },
+    {
+      "id": 330401,
+      "name": "Жимс",
+      "parentId": 324599,
+      "status": "enabled",
+      "image": null
+    }
+  ],
+  "products": [
+    {
+      "id": 921697,
+      "name": "Луугийн жимс",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330401,
+      "sourceCategoryId": 330401,
+      "sourceCategoryIds": [
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/712aea34-e7db-4ebb-9eac-44d1b161d36e.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330401/921697"
+    },
+    {
+      "id": 921696,
+      "name": "Самар",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330401,
+      "sourceCategoryId": 330401,
+      "sourceCategoryIds": [
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/1d5bff3d-599f-440b-8449-6122e50dde23.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330401/921696"
+    },
+    {
+      "id": 921694,
+      "name": "Хатаасан усан үзэм",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330401,
+      "sourceCategoryId": 330401,
+      "sourceCategoryIds": [
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/ec242718-55bc-484e-be82-006690e1d3ef.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330401/921694"
+    },
+    {
+      "id": 921693,
+      "name": "Киви",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330401,
+      "sourceCategoryId": 330401,
+      "sourceCategoryIds": [
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/215b12ae-ef72-4b35-a650-7130ce2663dd.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330401/921693"
+    },
+    {
+      "id": 921692,
+      "name": "Тарвас",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330401,
+      "sourceCategoryId": 330401,
+      "sourceCategoryIds": [
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/095b8cfa-0223-423a-92c7-8f115d334e78.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330401/921692"
+    },
+    {
+      "id": 921691,
+      "name": "Халуун чинжүү",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/d0915317-0455-4624-b8cb-5268bae3d4a6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921691"
+    },
+    {
+      "id": 921690,
+      "name": "Шанцай",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/cf612dc9-b213-4387-a326-78f4f7d3b3cb.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921690"
+    },
+    {
+      "id": 921684,
+      "name": "Цэцэгт байцаа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/bba70bb8-8137-4913-9dce-22dc9511194b.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921684"
+    },
+    {
+      "id": 921683,
+      "name": "Вандуй",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/674d3e28-c04a-467e-8404-6eeef96bbc8e.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921683"
+    },
+    {
+      "id": 921681,
+      "name": "Дуяа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/76aa0391-db8b-40cd-a1e3-f4975c4804a6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921681"
+    },
+    {
+      "id": 921679,
+      "name": "Цагаан гаа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/c523ad02-ed0f-4567-83ca-c1672b214887.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921679"
+    },
+    {
+      "id": 921678,
+      "name": "Жууцай",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/f38682c0-e899-4e74-88b4-5a3fa48d5af6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921678"
+    },
+    {
+      "id": 921677,
+      "name": "Эрдэнэ шиш",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/d0fba88a-b3db-4dce-a53a-473a383147be.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921677"
+    },
+    {
+      "id": 921676,
+      "name": "Цагаан мөөг",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/21d53bad-e1b4-469d-8bfe-3cb2c7188679.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921676"
+    },
+    {
+      "id": 921674,
+      "name": "Хар мөөг",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/2efeb1cb-65cf-483d-a1cb-6516eb12a64b.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921674"
+    },
+    {
+      "id": 921668,
+      "name": "Бор мөөг",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/c5ffc2c3-821e-4201-b5b2-f5e2ce325ec6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921668"
+    },
+    {
+      "id": 921656,
+      "name": "Чихэрлэг төмс",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/446718ef-0b99-407f-9dfe-adfafb6f3702.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921656"
+    },
+    {
+      "id": 921654,
+      "name": "Ягаан байцаа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/aa595d0e-0cd2-4a85-aeab-f25377c464aa.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921654"
+    },
+    {
+      "id": 921653,
+      "name": "Бууцай",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/c1564b37-1827-4841-93ac-45f07578a1b9.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921653"
+    },
+    {
+      "id": 921652,
+      "name": "Юуцай",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/ee81104a-efea-434d-bebc-85754bbd4bd9.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921652"
+    },
+    {
+      "id": 921651,
+      "name": "Хулуу",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/0ab91d75-0452-40c9-a59e-89e0e5624fcf.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921651"
+    },
+    {
+      "id": 921650,
+      "name": "Сармис",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/f7ff7f24-fbc5-466e-890a-75912128dc5f.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921650"
+    },
+    {
+      "id": 921649,
+      "name": "Үрлэн помидор",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/bc4a830e-cc51-4f58-a33c-f5857ef59ab1.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921649"
+    },
+    {
+      "id": 921647,
+      "name": "Сармисны гол",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/2e219ec1-79ec-474e-9003-722cd6bb0fe7.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921647"
+    },
+    {
+      "id": 921643,
+      "name": "Хаш",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/082551e2-2b41-4ad0-bbd3-9aa130443abd.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921643"
+    },
+    {
+      "id": 921642,
+      "name": "Цоо байцаа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/0a620df9-7a93-4bcc-8192-f9709ec9b706.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921642"
+    },
+    {
+      "id": 921640,
+      "name": "Цагаан лууван",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/e3a6c8fb-c8e9-4d40-b325-1e3c7b7e93a6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921640"
+    },
+    {
+      "id": 921639,
+      "name": "Төмс",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/5938dc61-02de-4646-9b13-ab0a801bcc8e.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921639"
+    },
+    {
+      "id": 921617,
+      "name": "Хатаасан мөөг",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 330402,
+      "sourceCategoryId": 330402,
+      "sourceCategoryIds": [
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/dd1c36d6-fc77-485e-9c2c-ba3d44ca358f.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/330402/921617"
+    },
+    {
+      "id": 881786,
+      "name": "Автомат кофены машин",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 326756,
+      "sourceCategoryId": 326756,
+      "sourceCategoryIds": [
+        326756
+      ],
+      "price": 1000,
+      "sourcePrice": "1000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/0f91d09d-00fe-44c8-a268-6158f6d0c8af.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/326756/881786"
+    },
+    {
+      "id": 881754,
+      "name": "Өөртөө үйлчлэх автомат худалдааны машин",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 326756,
+      "sourceCategoryId": 326756,
+      "sourceCategoryIds": [
+        326756
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 2,
+      "totalStock": 2,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/87d4f705-7de2-4435-9284-8e9a0c07e7e2.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/326756/881754"
+    },
+    {
+      "id": 881752,
+      "name": "Ухаалаг Өөртөө Үйлчлэх Автомат Машин",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 326756,
+      "sourceCategoryId": 326756,
+      "sourceCategoryIds": [
+        326756
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 1,
+      "totalStock": 1,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/1283faf4-cfce-4e6b-afb8-0a22e5e2a15c.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/326756/881752"
+    },
+    {
+      "id": 877950,
+      "name": "Салатны навчит лууль",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617,
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/35ea4bb8-83b3-4221-ad6e-89161791c026.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877950"
+    },
+    {
+      "id": 877949,
+      "name": "Брокли",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/63a9e323-6a27-42ab-84d9-14e971c71c4e.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877949"
+    },
+    {
+      "id": 877919,
+      "name": "Лийр",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/22ed801e-2c23-4748-b1a0-c3dfc94473b7.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877919"
+    },
+    {
+      "id": 877917,
+      "name": "Усан үзэм",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/af82b66e-fa8e-451a-8798-865ab5edd0a6.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877917"
+    },
+    {
+      "id": 877915,
+      "name": "Манго",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/f67f0b0d-e9b3-4c48-88d9-b9c4d714b2b7.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877915"
+    },
+    {
+      "id": 877914,
+      "name": "Тоор",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/a1cb54c4-6f02-41ff-94a2-652b8d210da2.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877914"
+    },
+    {
+      "id": 877909,
+      "name": "Интоор",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/68e49d68-2799-4c88-b375-1a157bf3e4dd.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877909"
+    },
+    {
+      "id": 877908,
+      "name": "Гадил",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/b31acf03-b3ca-4427-ae5a-56d9c034d010.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877908"
+    },
+    {
+      "id": 877886,
+      "name": "Амтат гуа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831,
+        330401
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/bfbc9b0c-d959-45df-bcf8-9aee9beb313f.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877886"
+    },
+    {
+      "id": 877854,
+      "name": "Хан боргоцой",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/db8c7d62-03b9-4777-88a6-48f4e8be8eb0.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877854"
+    },
+    {
+      "id": 877850,
+      "name": "Жүрж",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/f2eef0d2-0f2b-4ff3-b1d2-2a5e93bd8f12.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877850"
+    },
+    {
+      "id": 877848,
+      "name": "Нимбэг",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/3d5c6e9a-3c0b-4532-954b-08526d4208bf.jpg",
+        "https://cdn.zochil.shop/83ea0a0b-551e-46bc-8ace-42497ec724d8.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877848"
+    },
+    {
+      "id": 877847,
+      "name": "Гүзээлзгэнэ",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/23e6ef99-13b5-498c-8c6e-25579b454bc5.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877847"
+    },
+    {
+      "id": 877845,
+      "name": "Алим",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324831,
+      "sourceCategoryIds": [
+        324831
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/d2aa56cb-9961-4d50-a0d1-3e1fe04cc613.webp",
+        "https://cdn.zochil.shop/ec508923-182f-4c9a-8840-d2e423aa6787.webp",
+        "https://cdn.zochil.shop/3412a603-816e-431a-b3c9-0896418f2c27.webp"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324831/877845"
+    },
+    {
+      "id": 877089,
+      "name": "Яншуй",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": null,
+      "sourceCategoryIds": [],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/07c0a3b5-b6b7-42ab-96de-b18b5410a823.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/0/877089"
+    },
+    {
+      "id": 877088,
+      "name": "Хулуу",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617,
+        330402
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/89d27d8b-fa4a-4c41-a2e6-6dfa139c3b2a.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877088"
+    },
+    {
+      "id": 877085,
+      "name": "Улаан лооль",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/1e8667d1-ff24-4a75-9ee8-ca1513c3dbd6.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877085"
+    },
+    {
+      "id": 877084,
+      "name": "Өргөст хэмх",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/92a90a49-73c4-4eaf-b1cd-bc78ec8b9684.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877084"
+    },
+    {
+      "id": 877082,
+      "name": "Амтат чинжүү",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/9474e032-306a-4cbf-bc6c-6e07281d859c.jpg",
+        "https://cdn.zochil.shop/9521ec2b-170e-4b9d-8469-823b2cfa365b.jpg"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877082"
+    },
+    {
+      "id": 877075,
+      "name": "Ногоон сонгино",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": null,
+      "sourceCategoryId": 324617,
+      "sourceCategoryIds": [
+        324617
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/4ff9aab7-5d5d-4633-8d52-4ae93b8dca3d.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324617/877075"
+    },
+    {
+      "id": 877070,
+      "name": "Сонгино",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 324599,
+      "sourceCategoryId": 324599,
+      "sourceCategoryIds": [
+        324599
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/3fd9eace-c6b5-4449-b10d-d324f65f8f9c.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324599/877070"
+    },
+    {
+      "id": 877067,
+      "name": "Байцаа",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 324599,
+      "sourceCategoryId": 324599,
+      "sourceCategoryIds": [
+        324599
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": "1800.00",
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": true,
+      "hidePrice": false,
+      "stock": 1000,
+      "totalStock": 1000,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/e16c8446-b16b-4896-a7c4-100f1cc3f293.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324599/877067"
+    },
+    {
+      "id": 877052,
+      "name": "Лууван",
+      "status": "enabled",
+      "sourceSku": null,
+      "categoryId": 324599,
+      "sourceCategoryId": 324599,
+      "sourceCategoryIds": [
+        324599
+      ],
+      "price": 2000,
+      "sourcePrice": "2000.00",
+      "salePrice": null,
+      "saleDiscountPrice": null,
+      "saleCampaignPrice": null,
+      "saleStartAt": null,
+      "saleExpireAt": null,
+      "saleVerified": false,
+      "hidePrice": false,
+      "stock": 1500,
+      "totalStock": 1500,
+      "hasInventory": true,
+      "variantCount": 0,
+      "optionCount": 0,
+      "unit": null,
+      "images": [
+        "https://cdn.zochil.shop/07b376c3-1ceb-4258-b184-56aec3a0b8a8.png"
+      ],
+      "sourceUrl": "https://erdenesiinorgil.com/products/324599/877052"
+    }
+  ],
+  "reviewIssues": [
+    {
+      "productId": 877950,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877949,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877919,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877917,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877915,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877914,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877909,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877908,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877886,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877854,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877850,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877848,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877847,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877845,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324831
+    },
+    {
+      "productId": 877089,
+      "reason": "No primary category",
+      "sourceCategoryId": null
+    },
+    {
+      "productId": 877088,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877085,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877084,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877082,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    },
+    {
+      "productId": 877075,
+      "reason": "Primary category absent from public tree",
+      "sourceCategoryId": 324617
+    }
+  ],
+  "broadcasts": [
+    {
+      "id": 46775,
+      "title": "Бүх төрлийн шинэ ногоо, жимс хамгийн хямдаар Баяннуур аймгаас /БНХАУ/ - Ханбогд сум /Өмнөговь аймаг/",
+      "image": "https://cdn.zochil.shop/bb8f6e99-060e-4c80-a136-1e27bb48e86d.png",
+      "url": null
+    }
+  ],
+  "deliveryForReview": [
+    {
+      "title": "Өмнөговь аймаг",
+      "description": "Өмнөговь аймгийн нутаг дэвсгэр болон Ханбогд сум, Цагаан хад",
+      "publishedFee": "0.00",
+      "threshold": null
+    }
+  ]
+}
